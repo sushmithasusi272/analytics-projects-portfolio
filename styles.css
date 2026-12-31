@@ -280,7 +280,7 @@ h2 {
 
 .signal-row {
   display: grid;
-  grid-template-columns: 90px 1fr;
+  grid-template-columns: 110px 1fr;
   align-items: center;
   gap: 12px;
   margin-top: 21px;
